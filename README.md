@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/antallpt/pomodoro/actions/workflows/test.yml"><img src="https://github.com/antallpt/pomodoro/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/python-3.9+-4b8bbe" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
   <img src="https://img.shields.io/badge/dependencies-none-lightgrey" alt="Zero dependencies">
