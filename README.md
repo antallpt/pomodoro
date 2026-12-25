@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" alt="pomodoro running in art mode" width="480">
+  <img src="https://raw.githubusercontent.com/antallpt/pomodoro/main/assets/demo.gif" alt="pomodoro running in art mode" width="480">
 </p>
 
 ## ✨ Features
