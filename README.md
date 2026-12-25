@@ -33,7 +33,7 @@ The recommended way is [pipx](https://pipx.pypa.io/), which installs the `pomodo
 ```sh
 brew install pipx
 pipx ensurepath
-pipx install git+https://github.com/antallpt/pomodoro.git
+pipx install pomodoro-tui
 ```
 
 ### Linux
@@ -41,7 +41,7 @@ pipx install git+https://github.com/antallpt/pomodoro.git
 ```sh
 sudo apt install pipx        # Debian/Ubuntu — use dnf/pacman on other distros
 pipx ensurepath
-pipx install git+https://github.com/antallpt/pomodoro.git
+pipx install pomodoro-tui
 ```
 
 For desktop notifications, make sure `notify-send` is available (package `libnotify-bin` on Debian/Ubuntu — usually preinstalled).
